@@ -4,5 +4,8 @@
 * **Does the SDK support automatic database downloads?**  
   Indeed, the SDK does support automatic database downloads. An example demonstrating this functionality is available: [LoadFromKeyAndConsumeDatabase](https://github.com/IpAtlas/IpAtlasReaderSDK/blob/main/SdkConsumerExample/src/main/java/org/example/DatabaseExample.java#L57)
 
-* **Is there an SDK available for languages other than Java?**
-* **What is the process for obtaining a license key?**
+* **Is there an SDK available for languages other than Java?**  
+  Presently, the Java SDK is the only supported language. However, we do have plans to extend support to other languages in the near future.
+
+* **What is the process for obtaining a license key?**  
+  
