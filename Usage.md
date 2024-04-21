@@ -66,6 +66,20 @@ if (optionalGeoData .isPresent()) {
 }
 ```
 
+## Proxy Lookup
+To perform a proxy address lookup after successfully downloading and loading the database into memory, refer to the given example:
+
+```
+Optional<ProxyData> optional = proxyDatabaseReader.resolveProxy("101.98.226.225");
+if (optional.isPresent()) {
+     ProxyData proxyData = optional.get();
+
+     System.out.println(proxyData.getProxyType());
+     System.out.println(proxyData.getIpAddress());
+     System.out.println(proxyData.getSubnet());
+}
+```
+
 ## IP Address override using SDK
 The IpAtlas Reader SDK supports an IP address override. If the override is set, it will be checked before executing a lookup on the database. It's important to note that the override is done by the requested IP address, not by the subnet.
 
