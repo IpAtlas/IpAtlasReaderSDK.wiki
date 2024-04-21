@@ -29,6 +29,27 @@ DatabaseReader databaseReader = new DatabaseReaderBuilder()
 Optional<GeolocationData> optional = databaseReader.resolveIp("101.98.226.225");
 ```
 
+The same applies to the proxy database. Like the IP database, the proxy database can be loaded from an input stream or using only a license key.
+
+Database path:
+```
+ProxyDatabaseReader proxyDatabaseReader = new ProxyDatabaseReaderBuilder()
+         .databasePath(DATABASE_PATH)
+         .build();
+
+Optional<ProxyData> optional = proxyDatabaseReader.resolveProxy("101.98.226.225");
+```
+
+License key:
+```
+ProxyDatabaseReader proxyDatabaseReader = new ProxyDatabaseReaderBuilder()
+        .databaseLicenseKey("your-database-license-key")
+        .databaseDownloadLocation("path/to/download/database")
+        .build();
+
+Optional<ProxyData> optional = proxyDatabaseReader.resolveProxy("101.98.226.225");
+```
+
 ## IP Lookup
 To perform an IP address lookup after successfully downloading and loading the database into memory, refer to the given example:
 
